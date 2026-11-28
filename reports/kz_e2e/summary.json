@@ -1,0 +1,134 @@
+{
+  "gemma3:4b balanced": {
+    "judge": "gpt-oss:20b",
+    "all": {
+      "answered_in_scope": "76/78",
+      "oos_abstained": "10/12",
+      "answer_language_ok": 1.0,
+      "citation_precision": 0.6338093875994334,
+      "cross_lingual_citations": 0.08870886455268606,
+      "faithful": 0.8421052631578947,
+      "correct": 0.8066666666666666,
+      "retrieval_hit": 1.0,
+      "latency_p50_s": 1.3305016999947838,
+      "prompt_tokens_mean": 1253.088888888889,
+      "abstain_reasons": {
+        "model_abstained": 1,
+        "low_support": 1
+      }
+    },
+    "by_lang": {
+      "en": {
+        "answered_in_scope": "25/26",
+        "oos_abstained": "3/4",
+        "answer_language_ok": 1.0,
+        "citation_precision": 0.6533333333333333,
+        "cross_lingual_citations": 0.0,
+        "faithful": 0.94,
+        "correct": 0.8,
+        "retrieval_hit": 1.0,
+        "latency_p50_s": 1.198285999998916,
+        "prompt_tokens_mean": 1037.6666666666667,
+        "abstain_reasons": {
+          "low_support": 1
+        }
+      },
+      "ru": {
+        "answered_in_scope": "25/26",
+        "oos_abstained": "3/4",
+        "answer_language_ok": 1.0,
+        "citation_precision": 0.6255238095238095,
+        "cross_lingual_citations": 0.11933333333333333,
+        "faithful": 0.78,
+        "correct": 0.875,
+        "retrieval_hit": 1.0,
+        "latency_p50_s": 1.3986272000183817,
+        "prompt_tokens_mean": 1216.3,
+        "abstain_reasons": {
+          "model_abstained": 1
+        }
+      },
+      "kk": {
+        "answered_in_scope": "26/26",
+        "oos_abstained": "4/4",
+        "answer_language_ok": 1.0,
+        "citation_precision": 0.6230032648510909,
+        "cross_lingual_citations": 0.14455924510272336,
+        "faithful": 0.8076923076923077,
+        "correct": 0.75,
+        "retrieval_hit": 1.0,
+        "latency_p50_s": 1.393953450024128,
+        "prompt_tokens_mean": 1505.3,
+        "abstain_reasons": {}
+      }
+    },
+    "groups_correct_in_all_three": "14/26"
+  },
+  "gpt-oss:20b balanced": {
+    "judge": "gemma3:27b",
+    "all": {
+      "answered_in_scope": "71/78",
+      "oos_abstained": "12/12",
+      "answer_language_ok": 1.0,
+      "citation_precision": 0.6854460093896714,
+      "cross_lingual_citations": 0.09624413145539906,
+      "faithful": 0.9859154929577465,
+      "correct": 0.9577464788732394,
+      "retrieval_hit": 1.0,
+      "latency_p50_s": 1.407999849965563,
+      "prompt_tokens_mean": 1198.3333333333333,
+      "abstain_reasons": {
+        "model_abstained": 4,
+        "low_support": 3
+      }
+    },
+    "by_lang": {
+      "en": {
+        "answered_in_scope": "22/26",
+        "oos_abstained": "4/4",
+        "answer_language_ok": 1.0,
+        "citation_precision": 0.6590909090909091,
+        "cross_lingual_citations": 0.0,
+        "faithful": 1.0,
+        "correct": 1.0,
+        "retrieval_hit": 1.0,
+        "latency_p50_s": 1.332260800030781,
+        "prompt_tokens_mean": 1054.1666666666667,
+        "abstain_reasons": {
+          "model_abstained": 2,
+          "low_support": 2
+        }
+      },
+      "ru": {
+        "answered_in_scope": "26/26",
+        "oos_abstained": "4/4",
+        "answer_language_ok": 1.0,
+        "citation_precision": 0.717948717948718,
+        "cross_lingual_citations": 0.12820512820512822,
+        "faithful": 0.9807692307692307,
+        "correct": 0.9230769230769231,
+        "retrieval_hit": 1.0,
+        "latency_p50_s": 1.5822756000270601,
+        "prompt_tokens_mean": 1228.5,
+        "abstain_reasons": {}
+      },
+      "kk": {
+        "answered_in_scope": "23/26",
+        "oos_abstained": "4/4",
+        "answer_language_ok": 1.0,
+        "citation_precision": 0.6739130434782609,
+        "cross_lingual_citations": 0.15217391304347827,
+        "faithful": 0.9782608695652174,
+        "correct": 0.9565217391304348,
+        "retrieval_hit": 1.0,
+        "latency_p50_s": 1.4433000000135507,
+        "prompt_tokens_mean": 1312.3333333333333,
+        "abstain_reasons": {
+          "model_abstained": 2,
+          "low_support": 1
+        }
+      }
+    },
+    "groups_correct_in_all_three": "20/26"
+  }
+}

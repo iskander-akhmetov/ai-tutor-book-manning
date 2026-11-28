@@ -1,0 +1,228 @@
+{
+  "graders": [
+    "gemma3:4b",
+    "gemma3:27b",
+    "gpt-oss:20b",
+    "qwen3:30b"
+  ],
+  "criterion_means": {
+    "gemma3:4b": {
+      "accuracy": {
+        "correct": 1.85,
+        "partial": 1.25,
+        "vague": 0.9,
+        "wrong": 0.55
+      },
+      "completeness": {
+        "correct": 0.8,
+        "partial": 0.7,
+        "vague": 0.55,
+        "wrong": 0.25
+      },
+      "causal_link": {
+        "correct": 0.2,
+        "partial": 0.2,
+        "vague": 0.1,
+        "wrong": 0.0
+      },
+      "evidence": {
+        "correct": 0.85,
+        "partial": 0.35,
+        "vague": 0.35,
+        "wrong": 0.05
+      }
+    },
+    "gemma3:27b": {
+      "accuracy": {
+        "correct": 1.95,
+        "partial": 1.45,
+        "vague": 0.9,
+        "wrong": 0.85
+      },
+      "completeness": {
+        "correct": 0.75,
+        "partial": 0.8,
+        "vague": 0.4,
+        "wrong": 0.65
+      },
+      "causal_link": {
+        "correct": 0.2,
+        "partial": 0.2,
+        "vague": 0.05,
+        "wrong": 0.05
+      },
+      "evidence": {
+        "correct": 0.7,
+        "partial": 0.45,
+        "vague": 0.2,
+        "wrong": 0.1
+      }
+    },
+    "gpt-oss:20b": {
+      "accuracy": {
+        "correct": 1.95,
+        "partial": 1.05,
+        "vague": 0.6,
+        "wrong": 0.25
+      },
+      "completeness": {
+        "correct": 0.75,
+        "partial": 0.5,
+        "vague": 0.25,
+        "wrong": 0.05
+      },
+      "causal_link": {
+        "correct": 0.2,
+        "partial": 0.15,
+        "vague": 0.1,
+        "wrong": 0.05
+      },
+      "evidence": {
+        "correct": 0.35,
+        "partial": 0.15,
+        "vague": 0.1,
+        "wrong": 0.05
+      }
+    },
+    "qwen3:30b": {
+      "accuracy": {
+        "correct": 1.8,
+        "partial": 1.05,
+        "vague": 0.45,
+        "wrong": 0.25
+      },
+      "completeness": {
+        "correct": 0.75,
+        "partial": 0.75,
+        "vague": 0.2,
+        "wrong": 0.5
+      },
+      "causal_link": {
+        "correct": 0.1,
+        "partial": 0.05,
+        "vague": 0.05,
+        "wrong": 0.0
+      },
+      "evidence": {
+        "correct": 0.1,
+        "partial": 0.1,
+        "vague": 0.05,
+        "wrong": 0.05
+      }
+    }
+  },
+  "accuracy_pairwise_qwk": {
+    "gemma3:4b vs gemma3:27b": 0.761,
+    "gemma3:4b vs gpt-oss:20b": 0.699,
+    "gemma3:4b vs qwen3:30b": 0.668,
+    "gemma3:27b vs gpt-oss:20b": 0.745,
+    "gemma3:27b vs qwen3:30b": 0.67,
+    "gpt-oss:20b vs qwen3:30b": 0.793
+  },
+  "evidence_rate": {
+    "gemma3:4b": 0.4,
+    "gemma3:27b": 0.36,
+    "gpt-oss:20b": 0.16,
+    "qwen3:30b": 0.07
+  },
+  "calibration": {
+    "gemma3:4b": {
+      "slope": 0.66,
+      "intercept": 0.19,
+      "mae": [
+        0.65,
+        0.76
+      ],
+      "qwk": [
+        0.778,
+        0.71
+      ]
+    },
+    "gemma3:27b": {
+      "slope": 0.65,
+      "intercept": 0.15,
+      "mae": [
+        0.93,
+        1.01
+      ],
+      "qwk": [
+        0.567,
+        0.578
+      ]
+    },
+    "gpt-oss:20b": {
+      "slope": 0.64,
+      "intercept": 0.63,
+      "mae": [
+        0.93,
+        0.95
+      ],
+      "qwk": [
+        0.65,
+        0.629
+      ]
+    },
+    "qwen3:30b": {
+      "slope": 0.7,
+      "intercept": 0.6,
+      "mae": [
+        0.82,
+        0.86
+      ],
+      "qwk": [
+        0.675,
+        0.639
+      ]
+    }
+  },
+  "all_graders_reject_level": [
+    {
+      "item": "q027",
+      "level": "correct",
+      "scores": [
+        2.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "median": 1.0,
+      "answer": "Augustus advised his successors not to extend Roman control beyond the Rhine and Danube rivers to the north, which he considered key natural barriers to limit territorial expansion."
+    },
+    {
+      "item": "q041",
+      "level": "vague",
+      "scores": [
+        4.0,
+        4.0,
+        3.0,
+        3.0
+      ],
+      "median": 3.5,
+      "answer": "After the fall of the Western Roman Empire in 476, the former western territories fragmented into various Germanic kingdoms, each ruled by different tribes such as the Ostrogoths, Visigoths, and Franks. These new realms often adopted elements of Roman administration and law but were distinct in culture and governance. Meanwhile, the Eastern Roman Empire, centered in Constantinople, maintained continuity with the classical Roman state, preserving its legal, bureaucratic, and military structures. This eastern half became known as the Byzantine Empire, evolving into a powerful Christian state that influenced medieval Europe through its culture, religion, and political systems. Though the West dissolved into smaller polities, the East endured for centuries, shaping the broader trajectory of the medieval world."
+    },
+    {
+      "item": "q041",
+      "level": "wrong",
+      "scores": [
+        2.0,
+        3.0,
+        3.0,
+        2.0
+      ],
+      "median": 2.5,
+      "answer": "The Western Roman Empire fell in 476, leading to the rise of the Frankish Kingdom, while the Eastern Roman Empire was absorbed by the Ottoman Empire in 1453."
+    },
+    {
+      "item": "q042",
+      "level": "vague",
+      "scores": [
+        3.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "median": 4.0,
+      "answer": "Augustus reigned in the early first century BCE, consolidating power while maintaining the facade of the Roman Republic, emphasizing his role as a restorer of traditional values. His rule balanced autocratic control with republican institutions, using titles like \"princeps\" to avoid direct monarchy. In contrast, Diocletian emerged in the late third century CE, a time of severe political and military instability, and adopted a more centralized, autocratic approach to governance. He introduced sweeping reforms, including the division of the empire and a rigid administrative structure, to restore order. Both leaders sought to legitimize their authority, but Diocletian’s methods were more overtly hierarchical, reflecting the empire’s transformed needs under crisis. Their contrasting styles highlight the evolution of imperial governance in Rome."
+    }
+  ]
+}

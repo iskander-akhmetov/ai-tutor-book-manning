@@ -1,0 +1,37 @@
+services:
+  ollama:
+    image: ollama/ollama
+    volumes:
+      - ollama-models:/root/.ollama
+    restart: unless-stopped
+    # Uncomment on a machine with an NVIDIA GPU and the NVIDIA Container Toolkit:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+
+  tutor:
+    build: .
+    depends_on:
+      - ollama
+    ports:
+      - "8000:8000"
+    environment:
+      AITUTOR_LLM_BASE_URL: http://ollama:11434/v1
+      AITUTOR_LLM_MODEL: ${AITUTOR_LLM_MODEL:-gemma3:4b}
+      AITUTOR_CHUNKS: /app/data/chunks_rome_en.jsonl
+      AITUTOR_API_TOKENS: ${AITUTOR_API_TOKENS:?set AITUTOR_API_TOKENS in .env}
+      AITUTOR_RATE_LIMIT_PER_MIN: ${AITUTOR_RATE_LIMIT_PER_MIN:-30}
+      AITUTOR_ALLOW_MODEL_FALLBACK: ${AITUTOR_ALLOW_MODEL_FALLBACK:-1}
+      AITUTOR_ALLOW_WEB_FALLBACK: ${AITUTOR_ALLOW_WEB_FALLBACK:-1}
+    volumes:
+      - ./data:/app/data:ro
+      - tutor-logs:/app/logs
+    restart: unless-stopped
+
+volumes:
+  ollama-models:
+  tutor-logs:

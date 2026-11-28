@@ -1,0 +1,92 @@
+{
+  "gemma3:4b": {
+    "judge": "gpt-oss:20b",
+    "answered_in_scope": "42/43",
+    "false_abstention_rate": 0.023255813953488372,
+    "oos_abstained": "7/7",
+    "citation_precision": 0.7516948659805803,
+    "faithful": 0.9642857142857143,
+    "correct": 0.8809523809523809,
+    "relevant": 0.9523809523809523,
+    "latency_p50_s": 0.9932745499827433,
+    "latency_p95_s": 1.4247572000022046,
+    "prompt_tokens_mean": 953.86,
+    "completion_tokens_mean": 56.0,
+    "errors": 0,
+    "abstain_reasons": {
+      "model_abstained": 1
+    }
+  },
+  "gemma3:27b": {
+    "judge": "gpt-oss:20b",
+    "answered_in_scope": "43/43",
+    "false_abstention_rate": 0.0,
+    "oos_abstained": "7/7",
+    "citation_precision": 0.7481202260272027,
+    "faithful": 0.9883720930232558,
+    "correct": 0.9186046511627907,
+    "relevant": 0.9534883720930233,
+    "latency_p50_s": 4.529070999997202,
+    "latency_p95_s": 6.672979199967813,
+    "prompt_tokens_mean": 953.86,
+    "completion_tokens_mean": 80.52,
+    "errors": 0,
+    "abstain_reasons": {}
+  },
+  "gpt-oss:20b": {
+    "judge": "gemma3:27b",
+    "answered_in_scope": "42/43",
+    "false_abstention_rate": 0.023255813953488372,
+    "oos_abstained": "7/7",
+    "citation_precision": 0.8598915989159891,
+    "faithful": 1.0,
+    "correct": 0.9642857142857143,
+    "relevant": 1.0,
+    "latency_p50_s": 1.148226799967233,
+    "latency_p95_s": 2.118784999998752,
+    "prompt_tokens_mean": 979.18,
+    "completion_tokens_mean": 83.52,
+    "errors": 0,
+    "abstain_reasons": {
+      "model_abstained": 1
+    }
+  },
+  "qwen3:8b": {
+    "judge": "gpt-oss:20b",
+    "answered_in_scope": "43/43",
+    "false_abstention_rate": 0.0,
+    "oos_abstained": "7/7",
+    "citation_precision": 0.7757374408537199,
+    "faithful": 0.9767441860465116,
+    "correct": 0.9651162790697675,
+    "relevant": 1.0,
+    "latency_p50_s": 4.057147099985741,
+    "latency_p95_s": 8.162621599971317,
+    "prompt_tokens_mean": 970.68,
+    "completion_tokens_mean": 405.5,
+    "errors": 0,
+    "abstain_reasons": {}
+  },
+  "qwen3:30b": {
+    "judge": "gpt-oss:20b",
+    "answered_in_scope": "41/43",
+    "false_abstention_rate": 0.046511627906976744,
+    "oos_abstained": "7/7",
+    "citation_precision": 0.7971544715447154,
+    "faithful": 0.9878048780487805,
+    "correct": 0.9634146341463414,
+    "relevant": 0.9878048780487805,
+    "latency_p50_s": 4.824258149979869,
+    "latency_p95_s": 11.730983500019647,
+    "prompt_tokens_mean": 970.68,
+    "completion_tokens_mean": 865.9,
+    "errors": 0,
+    "abstain_reasons": {
+      "low_support": 2
+    },
+    "latency_p50_s_32k_context": 100.75924080002005,
+    "latency_p95_s_32k_context": 294.0391983000445,
+    "correct_rerun_same_answers": 0.926829268292683,
+    "note": "latency re-measured as qwen3:30b-8k (num_ctx 8192): with Ollama's 32k default context the model plus embedder and reranker overflowed the 24 GB GPU; all 50 answers were identical in both runs; the judge changed 5 of 82 verdicts between runs (correct 0.963 -> 0.927)"
+  }
+}

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aitutor"
+version = "0.1.0"
+description = "Companion code for the book Building AI Tutors with LLMs and RAG"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Iskander Akhmetov", email = "iskander.akhmetov@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "httpx>=0.27",
+  "pypdf>=4.0",
+  "nltk>=3.8",
+  "snowballstemmer>=2.2",
+  "rank-bm25>=0.2.2",
+  "networkx>=3.2",
+  "scikit-learn>=1.4",
+]
+
+[project.optional-dependencies]
+models = ["sentence-transformers>=3.0", "torch>=2.2", "transformers>=4.44"]
+serve = ["fastapi>=0.110", "uvicorn>=0.29"]
+voice = ["faster-whisper>=1.0", "piper-tts>=1.2"]
+lti = ["pyjwt[crypto]>=2.8"]
+eval = ["rouge-score>=0.1.2", "pandas>=2.1"]
+dev = ["pytest>=8.0", "jupyter>=1.0", "matplotlib>=3.8"]
+mcp = ["mcp>=1.0"]
+all = ["aitutor[models,serve,lti,eval,dev]"]
+
+[tool.setuptools.packages.find]
+include = ["aitutor*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["models: needs downloaded embedding or reranker models (skipped in CI)"]
+asyncio_default_fixture_loop_scope = "function"

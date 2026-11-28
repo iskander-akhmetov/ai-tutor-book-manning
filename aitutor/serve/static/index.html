@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roman History Tutor</title>
+<style>
+  :root { --ink: #1f2933; --muted: #616e7c; --line: #d9e2ec; --bg: #f5f7fa; --brand: #2f6fde; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 860px; margin: 28px auto; padding: 0 16px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 0 0 10px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+  .tabs button { background: #fff; color: var(--ink); border: 1px solid var(--line); font-weight: 600; }
+  .tabs button.active { background: var(--brand); color: #fff; border-color: var(--brand); }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+  form { display: flex; flex-wrap: wrap; gap: 8px; }
+  textarea { flex: 1 1 100%; min-height: 70px; padding: 10px; font: inherit; border: 1px solid var(--line); border-radius: 8px; }
+  select, input, button { font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); }
+  button { background: var(--brand); color: #fff; border: none; cursor: pointer; }
+  button.secondary { background: #fff; color: var(--brand); border: 1px solid var(--brand); }
+  button:disabled { opacity: .5; cursor: default; }
+  .badge { display: inline-block; font-size: .8rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+  .badge.corpus { background: #e3f9e5; color: #1f7a36; }
+  .badge.model { background: #fff3c4; color: #8d6100; }
+  .badge.web { background: #e0e8f9; color: #2a4fa0; }
+  .badge.safety { background: #ffe3e3; color: #a61b1b; }
+  #answer { white-space: pre-wrap; line-height: 1.55; }
+  #citations { margin: 12px 0 0; padding-left: 20px; color: var(--muted); font-size: .9rem; }
+  #fallbacks { display: none; margin-top: 12px; gap: 8px; flex-wrap: wrap; }
+  #feedback { margin-top: 12px; display: none; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .hidden { display: none !important; }
+  .token { flex: 1 1 180px; }
+  .quiz-item { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 12px; }
+  .quiz-options { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
+  .grade-box { margin-top: 8px; padding: 8px 10px; background: var(--bg); border-radius: 6px; font-size: .9rem; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: .9rem; }
+  .bar-track { flex: 1; height: 10px; background: var(--line); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--brand); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Roman History Tutor</h1>
+  <p class="sub">Answers come from the course library first. Every answer shows where it came from.</p>
+
+  <!-- Progressive chapter tabs: v1..v3 Ask & Modes (Ch 1, 4, 5), v4 Practice Quiz (Ch 6), v5 Progress & Reviews (Ch 7), v6 Voice & Streaming (Ch 10) -->
+  <div class="tabs" role="tablist">
+    <button type="button" class="active" data-tab="ask-pane">Tutor (Ch 1–5)</button>
+    <button type="button" data-tab="quiz-pane">Practice Quiz (Ch 6)</button>
+    <button type="button" data-tab="progress-pane">Learner Progress (Ch 7)</button>
+  </div>
+
+  <section id="ask-pane">
+    <div class="card">
+      <form id="ask-form">
+        <textarea id="question" maxlength="2000" required placeholder="Why did Constantine found Constantinople?"></textarea>
+        <select id="level" title="Learner level">
+          <option value="novice">Novice</option>
+          <option value="intermediate" selected>Intermediate</option>
+          <option value="expert">Expert</option>
+        </select>
+        <select id="mode" title="Tutoring mode (Ch 5)">
+          <option value="explain" selected>Explain</option>
+          <option value="hint">Hint</option>
+          <option value="socratic">Ask me questions</option>
+          <option value="check">Check my understanding</option>
+        </select>
+        <input id="token" class="token" type="password" placeholder="Access token (if your teacher gave you one)">
+        <button id="ask-btn" type="submit">Ask</button>
+        <button id="hint-btn" type="button" class="secondary" title="Climb the hint ladder one rung (Ch 5)">Give me a hint</button>
+        <button id="mic-btn" type="button" class="secondary" title="Speak your question with local Whisper ASR (Ch 10)">Speak question</button>
+      </form>
+    </div>
+
+    <div id="result" class="card hidden">
+      <span id="badge" class="badge"></span>
+      <div id="answer"></div>
+      <ol id="citations"></ol>
+      <div id="fallbacks">
+        <button type="button" class="secondary" data-source="model">Answer from model knowledge</button>
+        <button type="button" class="secondary" data-source="web">Search the web</button>
+      </div>
+      <div id="feedback">
+        <button type="button" class="secondary" data-rating="1" aria-label="Helpful">Helpful</button>
+        <button type="button" class="secondary" data-rating="-1" aria-label="Not helpful">Not helpful</button>
+        <button id="tts-btn" type="button" class="secondary">Read aloud</button>
+        <audio id="tts-audio" controls class="hidden"></audio>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz-pane" class="card hidden">
+    <h2>Grounded Practice Quiz</h2>
+    <form id="quiz-form">
+      <input id="quiz-topic" style="flex:1" required placeholder="Topic (e.g., Constantine, Augustus, Fall of Rome)">
+      <select id="quiz-n">
+        <option value="3" selected>3 items</option>
+        <option value="5">5 items</option>
+      </select>
+      <button id="quiz-btn" type="submit">Generate quiz</button>
+    </form>
+    <div id="quiz-list"></div>
+  </section>
+
+  <section id="progress-pane" class="card hidden">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2>Your Mastery &amp; Spaced Repetition Queue</h2>
+      <button id="refresh-profile" type="button" class="secondary">Refresh</button>
+    </div>
+    <p id="profile-summary" class="sub">No quiz attempts recorded in this session yet.</p>
+    <div id="mastery-bars"></div>
+    <h3 style="font-size:1rem; margin-top:16px;">Reviews due today (SM-2 / FSRS)</h3>
+    <ul id="due-list" style="color:var(--muted); font-size:.9rem;"></ul>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const sessionId = sessionStorage.getItem("sid") || crypto.randomUUID().replace(/-/g, "");
+sessionStorage.setItem("sid", sessionId);
+$("token").value = sessionStorage.getItem("token") || "";
+let lastQuestion = "";
+let lastAnswerId = null;
+let mediaRecorder = null;
+let audioChunks = [];
+
+document.querySelectorAll(".tabs button").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tabs button").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    for (const id of ["ask-pane", "quiz-pane", "progress-pane"]) {
+      $(id).classList.toggle("hidden", id !== btn.dataset.tab);
+    }
+    if (btn.dataset.tab === "progress-pane") loadProfile();
+  });
+});
+
+function headers(contentType = "application/json") {
+  const h = contentType ? { "Content-Type": contentType } : {};
+  const t = $("token").value.trim();
+  if (t) { h["Authorization"] = "Bearer " + t; sessionStorage.setItem("token", t); }
+  return h;
+}
+
+function setBadge(text, kind) {
+  $("badge").textContent = text;
+  $("badge").className = "badge " + kind;
+}
+
+function render(done) {
+  const kind = done.badge === "Safety notice" ? "safety" : done.source;
+  setBadge(done.badge, kind);
+  $("answer").textContent = done.text;
+  const list = $("citations");
+  list.replaceChildren();
+  for (const c of done.citations) {
+    const li = document.createElement("li");
+    const label = c.source + (c.page ? ", p. " + c.page : "");
+    if (c.url && /^https?:\/\//.test(c.url)) {
+      const a = document.createElement("a");
+      a.href = c.url; a.textContent = label; a.target = "_blank"; a.rel = "noopener noreferrer";
+      li.appendChild(a);
+    } else {
+      li.textContent = label;
+    }
+    if (c.quote) li.appendChild(document.createTextNode(" \u2014 \u201c" + c.quote + "\u201d"));
+    li.value = c.marker;
+    list.appendChild(li);
+  }
+  const fb = $("fallbacks");
+  fb.style.display = done.offer_fallbacks.length ? "flex" : "none";
+  for (const b of fb.querySelectorAll("button")) {
+    b.classList.toggle("hidden", !done.offer_fallbacks.includes(b.dataset.source));
+    b.disabled = false;
+  }
+  lastAnswerId = done.answer_id;
+  $("feedback").style.display = "flex";
+}
+
+async function ask(question, source, modeOverride) {
+  lastQuestion = question;
+  if (modeOverride) $("mode").value = modeOverride;
+  $("result").classList.remove("hidden");
+  $("answer").textContent = "";
+  $("citations").replaceChildren();
+  $("fallbacks").style.display = "none";
+  $("feedback").style.display = "none";
+  $("tts-audio").classList.add("hidden");
+  setBadge(source === "corpus" ? "Searching course materials\u2026" : "Working\u2026", source);
+  $("ask-btn").disabled = true;
+  const body = JSON.stringify({ question, source, level: $("level").value, mode: $("mode").value, session_id: sessionId });
+  try {
+    const resp = await fetch("/api/ask/stream", { method: "POST", headers: headers(), body });
+    if (!resp.ok) {
+      const err = await resp.json().catch(() => ({}));
+      $("answer").textContent = "Error " + resp.status + ": " + (typeof err.detail === "string" ? err.detail : "request rejected");
+      return;
+    }
+    const reader = resp.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = "";
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+      let cut;
+      while ((cut = buffer.indexOf("\n\n")) >= 0) {
+        const block = buffer.slice(0, cut);
+        buffer = buffer.slice(cut + 2);
+        const event = (block.match(/^event: (.*)$/m) || [])[1];
+        const data = JSON.parse((block.match(/^data: (.*)$/m) || [, "{}"])[1]);
+        if (event === "token") $("answer").textContent += data.text;
+        else if (event === "done") render(data);
+        else if (event === "error") $("answer").textContent = data.detail;
+      }
+    }
+  } catch (e) {
+    $("answer").textContent = "Network error. Please try again.";
+  } finally {
+    $("ask-btn").disabled = false;
+  }
+}
+
+$("ask-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const q = $("question").value.trim();
+  if (q) ask(q, "corpus");
+});
+
+$("hint-btn").addEventListener("click", () => {
+  const q = $("question").value.trim() || lastQuestion;
+  if (q) ask(q, "corpus", "hint");
+});
+
+$("fallbacks").addEventListener("click", (e) => {
+  const source = e.target.dataset.source;
+  if (source && lastQuestion) ask(lastQuestion, source);
+});
+
+$("feedback").addEventListener("click", async (e) => {
+  const rating = Number(e.target.dataset.rating);
+  if (!rating || !lastAnswerId) return;
+  await fetch("/api/feedback", { method: "POST", headers: headers(), body: JSON.stringify({ answer_id: lastAnswerId, rating }) });
+  $("feedback").style.display = "none";
+});
+
+$("tts-btn").addEventListener("click", async () => {
+  const text = $("answer").textContent.trim();
+  if (!text) return;
+  const resp = await fetch("/api/speak", { method: "POST", headers: headers(), body: JSON.stringify({ text }) });
+  if (!resp.ok) return;
+  const blob = await resp.blob();
+  const audio = $("tts-audio");
+  audio.src = URL.createObjectURL(blob);
+  audio.classList.remove("hidden");
+  audio.play().catch(() => {});
+});
+
+$("mic-btn").addEventListener("click", async () => {
+  if (mediaRecorder && mediaRecorder.state === "recording") {
+    mediaRecorder.stop();
+    $("mic-btn").textContent = "Speak question";
+    return;
+  }
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return;
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  audioChunks = [];
+  mediaRecorder = new MediaRecorder(stream);
+  mediaRecorder.ondataavailable = (e) => audioChunks.push(e.data);
+  mediaRecorder.onstop = async () => {
+    const blob = new Blob(audioChunks, { type: "audio/wav" });
+    const resp = await fetch("/api/transcribe", { method: "POST", headers: headers("audio/wav"), body: blob });
+    if (resp.ok) {
+      const data = await resp.json();
+      $("question").value = data.text || "";
+    }
+  };
+  mediaRecorder.start();
+  $("mic-btn").textContent = "Stop recording";
+});
+
+$("quiz-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const topic = $("quiz-topic").value.trim();
+  if (!topic) return;
+  const list = $("quiz-list");
+  list.textContent = "Generating grounded items\u2026";
+  const resp = await fetch("/api/quiz", {
+    method: "POST", headers: headers(),
+    body: JSON.stringify({ topic, n: Number($("quiz-n").value) })
+  });
+  if (!resp.ok) { list.textContent = "Could not generate quiz."; return; }
+  const data = await resp.json();
+  list.replaceChildren();
+  for (const item of data.items) {
+    const box = document.createElement("div");
+    box.className = "quiz-item";
+    const q = document.createElement("p");
+    q.innerHTML = "";
+    q.textContent = "[" + item.difficulty + "] " + item.question;
+    box.appendChild(q);
+    const input = document.createElement("input");
+    input.placeholder = item.options && item.options.length ? "Option text or answer" : "Your answer";
+    input.style.width = "70%";
+    if (item.options && item.options.length) {
+      const opts = document.createElement("div");
+      opts.className = "quiz-options";
+      for (const opt of item.options) {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "secondary"; b.textContent = opt;
+        b.addEventListener("click", () => { input.value = opt; });
+        opts.appendChild(b);
+      }
+      box.appendChild(opts);
+    }
+    const checkBtn = document.createElement("button");
+    checkBtn.type = "button"; checkBtn.textContent = "Grade"; checkBtn.style.marginLeft = "8px";
+    const gradeOut = document.createElement("div");
+    gradeOut.className = "grade-box hidden";
+    checkBtn.addEventListener("click", async () => {
+      if (!input.value.trim()) return;
+      const gResp = await fetch("/api/grade", {
+        method: "POST", headers: headers(),
+        body: JSON.stringify({ item_id: item.id, answer: input.value.trim(), session_id: sessionId, topic })
+      });
+      if (!gResp.ok) return;
+      const g = await gResp.json();
+      gradeOut.textContent = "Score: " + g.score + " / " + g.max_score + " \u2014 " + g.feedback;
+      gradeOut.classList.remove("hidden");
+    });
+    box.appendChild(input);
+    box.appendChild(checkBtn);
+    box.appendChild(gradeOut);
+    list.appendChild(box);
+  }
+});
+
+async function loadProfile() {
+  const resp = await fetch("/api/profile?session_id=" + encodeURIComponent(sessionId), { headers: headers(null) });
+  if (!resp.ok) return;
+  const p = await resp.json();
+  $("profile-summary").textContent = "Quizzes graded: " + (p.quizzes_taken || 0) +
+    " | Mean score: " + (p.mean_quiz_score != null ? p.mean_quiz_score : "\u2014") +
+    " | Reviews due: " + (p.reviews_due || 0);
+  const bars = $("mastery-bars");
+  bars.replaceChildren();
+  for (const [topic, score] of Object.entries(p.mastery || {})) {
+    const row = document.createElement("div");
+    row.className = "bar-row";
+    const lbl = document.createElement("span");
+    lbl.style.width = "180px";
+    lbl.textContent = topic;
+    const track = document.createElement("div");
+    track.className = "bar-track";
+    const fill = document.createElement("div");
+    fill.className = "bar-fill";
+    fill.style.width = Math.round(score * 100) + "%";
+    track.appendChild(fill);
+    const val = document.createElement("span");
+    val.textContent = Math.round(score * 100) + "%";
+    row.append(lbl, track, val);
+    bars.appendChild(row);
+  }
+  const due = $("due-list");
+  due.replaceChildren();
+  for (const card of (p.due_items || [])) {
+    const li = document.createElement("li");
+    li.textContent = card.item_id + " (interval: " + card.interval_days + "d, EF: " + card.easiness + ")";
+    due.appendChild(li);
+  }
+}
+
+$("refresh-profile").addEventListener("click", loadProfile);
+</script>
+</body>
+</html>

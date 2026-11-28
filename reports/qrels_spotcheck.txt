@@ -1,0 +1,260 @@
+=== q001 When did the emperor Augustus die?
+REF: Augustus died on 19 August AD 14, at Nola in Campania.
+SRC: ['Wikipedia: Augustus']
+  + Wikipedia: Augustus | Augustus (born Gaius Octavius; 23 September 63 BC – 19 August AD 14), also known as Octavian (Latin: Octavianus), was the founder of the Roman Empire and the first Roman emperor from 27 BC until his death in AD 14. The reign of Augustus initiated an imperial c
+  + Wikipedia: Augustus | After Tiberius succeeded Augustus, he was most likely the one who had Agrippa killed in exile. On 19 August AD 14, Augustus died at Nola, where his father had died. Both Tacitus and Cassius Dio claimed Livia poisoned him. Many historians dismiss the alleged po
+  + Wikipedia: Augustus | Augustus exiled his daughter for adultery in 2 BC, but inducted his grandsons into the college of priests at an early age and introduced them to the army in Gaul. After the deaths of Lucius in AD 2 and Gaius in AD 4, Augustus recalled Tiberius to Rome in June 
+  + Wikipedia: Tiberius | And before turning to enter the Capitol, he dismounted from his chariot and fell at the knees of his father, who was presiding over the ceremonies." "Since the consuls caused a law to be passed soon after this that he should govern the provinces jointly with A
+=== q002 In what year did Odoacer depose Romulus Augustulus?
+REF: In AD 476; the deposition is traditionally taken as the end of the Western Roman Empire.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 36', 'Wikipedia: Fall of the Western Roman Empire']
+  + Wikipedia: Odoacer | Odoacer (c. 433 – 15 March 493 AD), also spelled Odovacer or Odovacar, was a barbarian soldier and statesman from the Middle Danube who, as an officer of the Roman army, deposed the Western Roman child emperor Romulus Augustulus to become the ruler of Italy in
+  + Wikipedia: Romulus Augustulus | Romulus Augustus (c. 460–465 – c. 511–530), nicknamed Augustulus, was Roman emperor of the West from 31 October 475 until 4 September 476. Romulus was placed on the imperial throne while still a minor by his father Orestes, the magister militum, for whom he se
+  + Wikipedia: Fall of the Western Roman Empire | Julius Nepos ruled Italy and Dalmatia from Ravenna, and appointed Orestes, a former secretary of Attila, as magister militum. In 475, Orestes promised land in Italy to various Germanic mercenaries, Heruli, Scirian and Torcilingi, in exchange for their support.
+  + Wikipedia: Romulus Augustulus | It is possible that Orestes was waiting for some form of formal recognition or response from emperor Zeno in the east, which never came. Romulus would throughout his brief ten-month reign be little more than a figurehead, with his father, who retained the posi
+=== q003 When was Constantinople dedicated as the new capital?
+REF: Constantine dedicated Constantinople on 11 May AD 330.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 17', 'Wikipedia: Constantinople']
+  + Wikipedia: Constantine the Great | Licinius' defeat came to represent the defeat of a rival centre of pagan and Greek-speaking political activity in the East, as opposed to the Christian and Latin-speaking Rome, and it was proposed that a new Eastern capital should represent the integration of 
+  + Wikipedia: Constantinople | Yet it had been the capital of the state for over a thousand years, and it might have seemed unthinkable to suggest that the capital be moved to a different location. Nevertheless, Constantine identified the site of Byzantium as the right place: a place where 
+=== q004 When did Alaric's Visigoths sack Rome?
+REF: On 24 August AD 410; the sack lasted three days.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 31', 'Wikipedia: Sack of Rome (410)']
+  + Wikipedia: Sack of Rome (410) | The sack of Rome on 24 August 410 AD was undertaken by the Visigoths led by their king, Alaric. At that time, Rome was no longer the administrative capital of the Western Roman Empire, having been replaced first by Mediolanum (now Milan) in 286 and then by Rav
+  + Wikipedia: Sack of Rome (410) | Alaric survived the attack and, outraged at this treachery and frustrated by all the past failures at accommodation, gave up on negotiating with Honorius and headed back to Rome, which he besieged for the third and final time. On 24 August 410 the Visigoths en
+  + Wikipedia: Alaric I | No longer would negotiations suffice for Alaric, as his patience had reached its end, which led him to march on Rome for a third and final time. On 24 August 410, Alaric and his forces began the sack of Rome, an assault that lasted three days. After hearing re
+=== q005 When was the Battle of Adrianople fought?
+REF: On 9 August AD 378, near Adrianople in Thrace.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 26', 'Wikipedia: Battle of Adrianople']
+  + Wikipedia: Battle of Adrianople | The Battle of Adrianople, also known as Battle of Hadrianopolis, was fought between the Eastern Roman army led by the Roman emperor Valens and Gothic rebels (largely Thervings as well as Greutungs, non-Gothic Alans, and various local rebels), led by Fritigern.
+  + Wikipedia: Valens | According to the Latin historians Ammianus Marcellinus and Paulus Orosius, on 9 August 378, Valens and most of his army were killed fighting the Goths near Hadrianopolis in Thrace (Adrianople, Edirne). Ammianus is the primary source for the battle. Valens open
+  + Wikipedia: Fall of the Western Roman Empire | In the Battle of Adrianople (9 August 378), Valens lost much of that army and his own life. All of the Balkan provinces were thus exposed to raiding, without effective response from the remaining garrisons who were "more easily slaughtered than sheep". Cities 
+=== q006 When did Constantinople fall to the Ottoman Turks?
+REF: On 29 May 1453, after a siege led by Sultan Mehmed II.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 68', 'Wikipedia: Fall of Constantinople']
+  + Wikipedia: Fall of Constantinople | Constantinople, the capital city of the Byzantine Empire, was captured by the Ottoman Empire on 29 May 1453 as part of the culmination of a 53-day siege which had begun on 6 April. The attacking Ottoman Army, which significantly outnumbered Constantinople's de
+  + Wikipedia: Constantinople | In April, having quickly seized Byzantine coastal settlements along the Black Sea and Sea of Marmara, Ottoman troops in Rumelia and Anatolia assembled outside the Byzantine capital. Their fleet moved from Gallipoli to nearby Diplokionion, and the sultan himsel
+  + Wikipedia: Constantine XI Palaiologos | The second concern was religious conflict within what little remained of his empire. Emperor Constantine and his predecessor John VIII both supported the reunion between the Greek Orthodox and Catholic Churches proclaimed at the Council of Florence. They accor
+=== q007 When was the Battle of the Milvian Bridge?
+REF: On 28 October AD 312, when Constantine defeated Maxentius outside Rome.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 14', 'Wikipedia: Battle of the Milvian Bridge']
+  + Wikipedia: Battle of the Milvian Bridge | The Battle of the Milvian Bridge took place between the Roman Emperors Constantine I and Maxentius on 28 October AD 312. It takes its name from the Milvian Bridge, an important route over the Tiber. Constantine won the battle and started on the path that led h
+=== q008 On what date was Julius Caesar assassinated?
+REF: On the Ides of March, 15 March 44 BC, at a meeting of the Senate.
+SRC: ['Wikipedia: Assassination of Julius Caesar']
+  + Wikipedia: Assassination of Julius Caesar | Julius Caesar, the Roman dictator, was assassinated on the Ides of March (15 March), 44 BC, by a group of senators during a Senate session at the Curia of Pompey, located within the Theatre of Pompey in Rome. The conspirators, numbering 60 individuals and led 
+  + Wikipedia: Augustus | The following year, Octavius presided over the Greek games commemorating the opening of Caesar's Temple of Venus Genetrix. He wished to join Caesar's staff for the African campaign but gave way when his mother Atia protested over his poor health. Caesar allowe
+  + Wikipedia: Assassination of Julius Caesar | There would be conspirators waiting in the water for Caesar, with daggers drawn. Another plan was to attack at a gladiatorial game, which had the benefit that nobody would be suspicious of armed men. Finally, somebody brought up the idea to assassinate Caesar 
+  + Wikipedia: Assassination of Julius Caesar | According to the ancient historian Plutarch, a seer had warned Caesar that his life would be in danger no later than the Ides of March. The Roman biographer Suetonius identifies this seer as a haruspex named Spurinna. On 1 March, Caesar watched Cassius speakin
+=== q009 In what year was construction of Hadrian's Wall begun?
+REF: In AD 122, during the reign of Hadrian, in the province of Britannia.
+SRC: ["Wikipedia: Hadrian's Wall"]
+  + Wikipedia: Hadrian's Wall | Hadrian's Wall is a former defensive fortification of the Roman province of Britannia, begun in AD 122 in the reign of the Emperor Hadrian. Running from Wallsend on the River Tyne in the east to Bowness-on-Solway in the west of what is now northern England, it
+  + Wikipedia: Hadrian's Wall | As British archaeologist Neil Faulkner explains, "the wall, like other great Roman frontier monuments was as much a propaganda statement as a functional facility". There is some evidence that Hadrian's Wall was originally covered in plaster and then whitewashe
+  + Wikipedia: Hadrian | Hadrian may have consciously exploited these positive, popular connections during his own travels. In the Historia Augusta, Hadrian is described as "a little too much Greek", too cosmopolitan for a Roman emperor. Prior to Hadrian's arrival in Britannia, the pr
+=== q010 When did the Vandals sack Rome?
+REF: In June AD 455, under their king Genseric (Gaiseric); they plundered the city for about two weeks.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 36', 'Wikipedia: Sack of Rome (455)']
+  + Wikipedia: Sack of Rome (410) | The religious and political attacks on Christianity spurred Saint Augustine to write a defense, The City of God, which went on to become foundational to Christian thought. The sack was a culmination of many terminal problems facing the Western Roman Empire. Do
+  + Wikipedia: Gaiseric | Gaiseric (c. 389 – 25 January 477 AD), also known as Geiseric or Genseric (Latin: Gaisericus, Geisericus; reconstructed Vandalic: *Gaisarīx) was king of the Vandals and Alans from 428 to 477 AD. He ruled over the Vandal kingdom and migrated the kingdom to Nort
+=== q011 In what year was the Battle of the Catalaunian Plains fought?
+REF: In AD 451 (traditionally dated 20 June 451).
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 35', 'Wikipedia: Battle of the Catalaunian Plains']
+  + Wikipedia: Flavius Aetius | Flavius Aetius (also spelled Aëtius; Latin: [aːˈɛtiʊs]; c. 390 – 21 September 454) was a Roman general and statesman of the closing period of the Western Roman Empire. He was a military commander and the most influential man in the Empire for two decades (433–
+  + Wikipedia: Battle of the Catalaunian Plains | The Battle of the Catalaunian Plains (or Fields), also called the Battle of the Campus Mauriacus, Battle of Châlons, Battle of Troyes or the Battle of Maurica, took place on 20 June 451 AD, pitting a coalition led by the Roman general Flavius Aetius and the Vi
+  + Wikipedia: Battle of the Catalaunian Plains | The Battle of the Catalaunian Plains is given its first modern historical perspective by Edward Gibbon, who called it the last victory achieved in the name of the Western Roman Empire. The first individual historical survey of the battle was given by Edward Sh
+  + Wikipedia: Battle of the Catalaunian Plains | It should never be forgotten that in the summer of 451 and again in 452, the whole fate of western civilization hung in the balance. Had the Hunnish army not been halted in these two successive campaigns, had its leader toppled Valentinian from his throne and 
+=== q012 When was Justinian's church of Hagia Sophia completed?
+REF: It was completed and dedicated in AD 537.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 40', 'Wikipedia: Hagia Sophia']
+  + Wikipedia: Justinian I | Under Justinian's reign, the San Vitale in Ravenna, which features two famous mosaics representing Justinian and Theodora, was completed under the sponsorship of Julius Argentarius. Most notably, he had the Hagia Sophia, originally a basilica-style church that
+  + Wikipedia: Hagia Sophia | The current structure was built by the Byzantine emperor Justinian I as the Christian basilica of Constantinople between 532–537 and was designed by the Greek geometers Isidore of Miletus and Anthemius of Tralles. It was formally called the Temple of God's Hol
+  + Wikipedia: Hagia Sophia | Hagia Sophia, officially the Hagia Sophia Grand Mosque, is a mosque and a major cultural and historical site in Istanbul, Turkey. It was formerly a church (360–1453) and a museum (1935–2020). The last of three church buildings to be successively erected on the
+  + Wikipedia: Constantinople | This was the great cathedral of the city, whose dome was said to be held aloft by God alone, and which was directly connected to the palace so that the imperial family could attend services without passing through the streets. "The architectural form of the bu
+=== q013 Who was the first Roman emperor?
+REF: Augustus (born Gaius Octavius, known as Octavian), who held sole power from 27 BC to AD 14.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 3', 'Wikipedia: Augustus']
+  + Wikipedia: Praetorian Guard | In the Orient, Antony commanded three cohorts; in 32 BC, Antony issued coins honouring his Praetorian Guard. According to the historian Orosius, Octavian commanded five cohorts at the Battle of Actium in 31 BC; in the aftermath of Roman civil war, the victorio
+  + Wikipedia: Nerva–Antonine dynasty | The Nerva–Antonine dynasty comprised seven Roman emperors who ruled from 96 AD to 192 AD: Nerva (96–98), Trajan (98–117), Hadrian (117–138), Antoninus Pius (138–161), Marcus Aurelius (161–180), Lucius Verus (161–169), and Commodus (177–192). The first five of 
+  + Wikipedia: Praetorian Guard | The Praetorian Guard (Latin: cohortes praetoriae) was the imperial guard of the Imperial Roman army that served various roles for the Roman emperor including being a bodyguard unit, counterintelligence, crowd control and gathering military intelligence. During
+  + Wikipedia: Crisis of the Third Century | However the trend of civil war would continue after the abdication of Diocletian in the Civil wars of the Tetrarchy (306–324) until the rise of Constantine the Great as sole Emperor. The first Roman emperor Augustus, who had established the Pax Augusta ('Peace
+=== q014 Who is traditionally considered the last emperor of the Western Roman Empire?
+REF: Romulus Augustulus, deposed by Odoacer in 476 (Julius Nepos continued to claim the title until 480).
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 36', 'Wikipedia: Romulus Augustulus']
+  + Wikipedia: Romulus Augustulus | From this point on Gothic kings held power in Rome. Later Eastern Roman authors continued to regard him as the last emperor of the western empire. Procopius (c. 500 – after 565) considered Romulus to have been the last legitimate ruler in the west, as did Jord
+  + Wikipedia: Romulus Augustulus | This monastery became prominent under Pope Gregory I (r. 590–604) and was active until the 10th century. Very few records survive of Romulus's reign. Any policies that he might have pursued are not known. The scant narrative record and few known coins, in addi
+  + Wikipedia: Odoacer | Odoacer (c. 433 – 15 March 493 AD), also spelled Odovacer or Odovacar, was a barbarian soldier and statesman from the Middle Danube who, as an officer of the Roman army, deposed the Western Roman child emperor Romulus Augustulus to become the ruler of Italy in
+  + Wikipedia: Roman Empire | Theodosius I, the last emperor to rule over both East and West, died in 395 after making Christianity the state religion. The Western Roman Empire began to disintegrate in the early 5th century. The Romans fought off all invaders, most famously Attila, but the
+=== q015 Who led the Visigoths when they sacked Rome in 410?
+REF: Alaric I, king of the Visigoths.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 31', 'Wikipedia: Alaric I']
+  + Wikipedia: Romulus Augustulus | After various divisions were made throughout the 4th century, the empire was firmly and permanently divided into a western and eastern sphere of imperial administration from the death of emperor Theodosius I (r. 379–395) in 395 onwards. Though modern historian
+  + Wikipedia: Sack of Rome (410) | The sack of Rome on 24 August 410 AD was undertaken by the Visigoths led by their king, Alaric. At that time, Rome was no longer the administrative capital of the Western Roman Empire, having been replaced first by Mediolanum (now Milan) in 286 and then by Rav
+  + Wikipedia: Alaric I | Alaric I (; Gothic: 𐌰𐌻𐌰𐍂𐌴𐌹𐌺𐍃, Alarīks lit.'ruler of all'; Latin: Alaricus; c. 370 – 411 AD) was the first king of the Visigoths, from 395 to 410. He rose to leadership of the Goths who came to occupy Moesia—territory acquired a couple of decades earlier by a c
+  + Wikipedia: Fall of the Western Roman Empire | In 410, Alaric took Rome by starvation, and sacked it for three days. He invited its remaining barbarian slaves to join him, which many did. There was relatively little destruction. In some Christian holy places, Alaric's men even refrained from wanton violenc
+=== q016 Which Roman emperor was killed at the Battle of Adrianople?
+REF: The Eastern emperor Valens.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 26', 'Wikipedia: Valens']
+  + Wikipedia: Valens | According to the Latin historians Ammianus Marcellinus and Paulus Orosius, on 9 August 378, Valens and most of his army were killed fighting the Goths near Hadrianopolis in Thrace (Adrianople, Edirne). Ammianus is the primary source for the battle. Valens open
+  + Wikipedia: Sack of Rome (410) | The Goths, one of the Germanic tribes, had invaded the Roman Empire on and off since 238. But in the late 4th century, the Huns began to invade the lands of the Germanic tribes, and pushed many of them into the Roman Empire with greater fervor. In 376, the Hun
+  + Wikipedia: Battle of Adrianople | The Battle of Adrianople, also known as Battle of Hadrianopolis, was fought between the Eastern Roman army led by the Roman emperor Valens and Gothic rebels (largely Thervings as well as Greutungs, non-Gothic Alans, and various local rebels), led by Fritigern.
+  + Wikipedia: Valens | Valens (; Latin: Valens; 328 – 9 August 378) was Roman emperor from 364 to 378. Following a largely unremarkable military career, he was named co-emperor by his elder brother Valentinian I, who gave him the eastern half of the Roman Empire to rule. In 378, Val
+=== q017 Which Roman general commanded against Attila at the Catalaunian Plains?
+REF: Flavius Aetius, allied with the Visigothic king Theodoric I.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 35', 'Wikipedia: Flavius Aetius']
+  + Wikipedia: Flavius Aetius | Flavius Aetius (also spelled Aëtius; Latin: [aːˈɛtiʊs]; c. 390 – 21 September 454) was a Roman general and statesman of the closing period of the Western Roman Empire. He was a military commander and the most influential man in the Empire for two decades (433–
+  + Wikipedia: Battle of the Catalaunian Plains | The Battle of the Catalaunian Plains (or Fields), also called the Battle of the Campus Mauriacus, Battle of Châlons, Battle of Troyes or the Battle of Maurica, took place on 20 June 451 AD, pitting a coalition led by the Roman general Flavius Aetius and the Vi
+  + Wikipedia: Attila | Lupus, bishop of Troyes, is also credited with saving his city by meeting Attila in person. Aëtius moved to oppose Attila, gathering troops from among the Franks, the Burgundians, and the Celts. A mission by Avitus and Attila's continued westward advance convi
+  + Wikipedia: Fall of the Western Roman Empire | In 444, the Huns were united under Attila. His subjects included Huns, outnumbered several times over by other groups, predominantly Germanic peoples. His power rested partly on his continued ability to reward his favoured followers with precious metals, and h
+=== q018 Who was the last Byzantine emperor?
+REF: Constantine XI Palaiologos, who died defending Constantinople in 1453.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 68', 'Wikipedia: Constantine XI Palaiologos']
+  + Wikipedia: Constantine XI Palaiologos | The second concern was religious conflict within what little remained of his empire. Emperor Constantine and his predecessor John VIII both supported the reunion between the Greek Orthodox and Catholic Churches proclaimed at the Council of Florence. They accor
+  + Wikipedia: Roman Empire | Theodosius I, the last emperor to rule over both East and West, died in 395 after making Christianity the state religion. The Western Roman Empire began to disintegrate in the early 5th century. The Romans fought off all invaders, most famously Attila, but the
+  + Wikipedia: Constantine XI Palaiologos | Constantine XI Dragases Palaiologos or Dragaš Palaeologus (Greek: Κωνσταντῖνος Δραγάσης Παλαιολόγος, romanized: Kōnstantīnos Dragásēs Palaiológos; 8 February 1404 – 29 May 1453) was the last reigning Byzantine emperor from 23 January 1449 until his death in ba
+  + Wikipedia: Constantine XI Palaiologos | Constantine was the last Christian ruler of Constantinople, which alongside his bravery at the city's fall cemented him as a near-legendary figure in later histories and Greek folklore. Some saw the foundation of Constantinople (the New Rome) under Constantine
+=== q019 Which general reconquered North Africa from the Vandals for Justinian?
+REF: Belisarius, in the Vandalic War of 533-534.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 41', 'Wikipedia: Belisarius']
+  + Wikipedia: Justinian I | Imprisoned, the deposed king appealed to Justinian. Justinian protested Gelimer's actions, demanding that Gelimer return the kingdom to Hilderic. Gelimer replied, in effect, that Justinian had no authority to make these demands. Angered at this response, Justi
+  + Gibbon, Decline and Fall, Vol. 4 | He exulted in the glorious act of restoring Africa and Italy to the republic; but the calamities which followed the departure of Belisarius betrayed the impotence of the conqueror, and accomplished the ruin of those unfortunate countries. From his new acquisit
+  + Wikipedia: Belisarius | Belisarius tried to enter the Hippodrome, where the rioters had gathered, through the emperor's box, but was blocked by its guards. Belisarius was surprised and informed Justinian, who ordered him to enter from another direction. Entering the Hippodrome, he wa
+  + Wikipedia: Justinian I | Justinian I (Latin: Iustinianus, Ancient Greek: Ἰουστινιανός, romanized: Ioustinianós; 482 – 14 November 565), also known as Justinian the Great, was Roman emperor from 527 to 565. His reign was marked by the ambitious but only partly realized renovatio imperi
+=== q020 Which emperor, called the Apostate, tried to restore the old pagan cults?
+REF: Julian, who reigned from 361 to 363.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 23', 'Wikipedia: Julian (emperor)']
+  + Gibbon, Decline and Fall, Vol. 2 | The virtues of Trajan appear more steady and natural, and the philosophy of Marcus is more simple and consistent. Yet Julian sustained adversity with firmness, and prosperity with moderation. After an interval of one hundred and twenty years from the death of 
+  + Wikipedia: Julian (emperor) | Julian's tale was told by his closest companion, the Christian saint Caesarius, and accounts for the transition from a Christian philosophy student in Athens to a pagan Roman Augustus of the old nature. Julian's letters are an important part of the symbolism o
+  + Gibbon, Decline and Fall, Vol. 3 | If the Pagans wanted patience to suffer they wanted spirit to resist; and the scattered myriads, who deplored the ruin of the temples, yielded, without a contest, to the fortune of their adversaries. The disorderly opposition of the peasants of Syria, and the 
+  + Wikipedia: Julian (emperor) | Julian was the last non-Christian ruler of the Roman Empire, and he believed it necessary to restore the Empire's ancient Roman values and traditions in order to save it from dissolution. He purged the top-heavy state bureaucracy, openly promoted pagans to hig
+=== q021 Who succeeded Marcus Aurelius as emperor?
+REF: His son Commodus, in AD 180.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 4', 'Wikipedia: Commodus']
+  + Wikipedia: Nerva–Antonine dynasty | Hadrian died that same year, and Antoninus began a peaceful, benevolent reign. He adhered strictly to Roman traditions and institutions, and shared his power with the Roman Senate. Marcus Aurelius and Lucius Verus succeeded Antoninus Pius in 161 upon that empe
+  + Wikipedia: Marcus Aurelius | Lucius Verus may have died from the plague in 169. When Marcus himself died in 180, he was succeeded by his son Commodus. Commodus's succession after Marcus has been a subject of debate among both contemporary and modern historians. The column and equestrian s
+  + Wikipedia: Marcus Aurelius | He married Antoninus's daughter Faustina in 145. After Antoninus died in 161, Marcus acceded to the throne alongside his adoptive brother, who took the regnal name Lucius Aurelius Verus. Under the reign of Marcus Aurelius, the Roman Empire witnessed much milit
+  + Wikipedia: Commodus | Commodus (; Latin: [ˈkɔmmɔdʊs]; 31 August 161 – 31 December 192) was Roman emperor from 177 to 192, first serving as nominal co-emperor under his father Marcus Aurelius and then ruling alone from 180. Commodus's sole reign is commonly thought to mark the end o
+=== q022 Who was king of the Vandals during the sack of Rome in 455?
+REF: Genseric (also spelled Gaiseric).
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 36', 'Wikipedia: Gaiseric']
+  + Wikipedia: Sack of Rome (455) | The sack of Rome in 455 was carried out by the Vandals led by their king Gaiseric. A 442 treaty between the Western Roman Empire and Vandal Kingdom included a marriage of state between the daughter of Roman Emperor Valentinian III and the son of Gaiseric. Vale
+  + Wikipedia: Gaiseric | Gaiseric was of the opinion that these acts voided his 442 peace treaty with Valentinian, and on 31 May, he and his men landed on Italian soil. Responding to the actions of Petronius Maximus, Gaiseric moved a large seaborne force from Carthage to Italy and sac
+  + Wikipedia: Gaiseric | Gaiseric (c. 389 – 25 January 477 AD), also known as Geiseric or Genseric (Latin: Gaisericus, Geisericus; reconstructed Vandalic: *Gaisarīx) was king of the Vandals and Alans from 428 to 477 AD. He ruled over the Vandal kingdom and migrated the kingdom to Nort
+  + Gibbon, Decline and Fall, Vol. 3 | If all the Barbarian conquerors had been annihilated in the same hour, their total destruction would not have restored the empire of the West: and if Rome still survived, she survived the loss of freedom, of virtue, and of honor. Sack Of Rome By Genseric, King
+=== q023 Who killed Odoacer and became ruler of Italy in 493?
+REF: Theodoric the Great, king of the Ostrogoths.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 39', 'Wikipedia: Theodoric the Great']
+  + Wikipedia: Theodoric the Great | For several years, the armies of Odoacer and Theodoric vied for supremacy across the Italian peninsula. Theodoric besieged Odoacer in Ravenna until 2 February 493, when a treaty was signed making the kings joint rulers of Italy. Theodoric entered Ravenna on 5 
+  + Wikipedia: Theodoric the Great | The emperor Zeno made him commander of the Eastern Roman forces in 483 and consul in 484. Nevertheless, Theodoric remained in constant hostilities with the emperor and frequently raided East Roman territory. At the behest of Zeno, in 489 Theodoric attacked Odo
+  + Wikipedia: Ravenna | In 409, King Alaric I of the Visigoths simply bypassed Ravenna, and went on to sack Rome in 410 and to take Galla Placidia, daughter of Emperor Theodosius I, hostage. After many vicissitudes, Galla Placidia returned to Ravenna with her son, Emperor Valentinian
+  + Wikipedia: Odoacer | The boy-emperor, elevated by his father Orestes less than a year earlier, never gained authority beyond central Italy. With senatorial support, Odoacer then ruled autonomously while formally recognizing both Julius Nepos and Zeno. After Nepos's murder in 480, 
+=== q024 Who were the emperors of the period Gibbon called the happiest in human history?
+REF: Nerva, Trajan, Hadrian, Antoninus Pius and Marcus Aurelius (AD 96-180), often called the Five Good Emperors.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 3', 'Wikipedia: Nerva–Antonine dynasty']
+  + Wikipedia: Nerva–Antonine dynasty | But so soon as the empire fell once more to the heirs by birth, its ruin recommenced. Machiavelli argued that these adopted emperors earned the respect of those around them through good governance: Titus, Nerva, Trajan, Hadrian, Antoninus, and Marcus had no ne
+  + Gibbon, Decline and Fall, Vol. 1 | The vast extent of the Roman empire was governed by absolute power, under the guidance of virtue and wisdom. The armies were restrained by the firm but gentle hand of four successive emperors, whose characters and authority commanded involuntary respect. The f
+  + Wikipedia: Nerva–Antonine dynasty | Marcus Aurelius's naming of his son Commodus as heir was considered to be an unfortunate choice and the beginning of the Empire's decline. With the murder of Commodus in 192, the Nerva–Antonine dynasty came to an end. It was followed by a brief period of turbu
+  + Wikipedia: Nerva–Antonine dynasty | Hadrian died that same year, and Antoninus began a peaceful, benevolent reign. He adhered strictly to Roman traditions and institutions, and shared his power with the Roman Senate. Marcus Aurelius and Lucius Verus succeeded Antoninus Pius in 161 upon that empe
+=== q025 What did the Praetorian Guard do after murdering the emperor Pertinax in 193?
+REF: They offered the empire to the highest bidder; the senator Didius Julianus won by promising each soldier a large donative.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 5', 'Wikipedia: Didius Julianus']
+  + Wikipedia: Praetorian Guard | To ensure the loyalty of the Praetorian Guard, Emperor Otho granted the Praetorians the right to appoint their own prefects. After defeating Otho, Vitellius disbanded the Praetorians and established a new Guard composed of sixteen cohorts. In his war against V
+  + Wikipedia: Praetorian Guard | He ordered a massacre of civilians carried out by the equites singulares Augusti, which led to an arranged battle with the Urban Cohorts. Commodus fell victim to a conspiracy aided by his Praetorian prefect Quintus Aemilius Laetus in 192. The new emperor Perti
+  + Wikipedia: Septimius Severus | According to Cassius Dio, however, after 197 Severus fell heavily under the influence of his Praetorian prefect, Gaius Fulvius Plautianus, who came to have almost total control of the imperial administration. At the same time, a bloody power crisis erupted bet
+  + Wikipedia: Didius Julianus | Titus Flavius Claudius Sulpicianus, prefect of Rome and Pertinax's father-in-law, who was in the Praetorian camp ostensibly to calm the troops, began making offers for the throne. Meanwhile, Julianus also arrived at the camp, and since his entrance was barred,
+=== q026 What was the Tetrarchy?
+REF: Diocletian's system, set up in 293, of four rulers: two senior emperors (Augusti) and two junior emperors (Caesares).
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 13', 'Wikipedia: Tetrarchy']
+  + Wikipedia: Constantine the Great | Maximian ruled in the West, from his capitals at Mediolanum (Milan, Italy) or Augusta Treverorum (Trier, Germany), while Diocletian ruled in the East, from Nicomedia (İzmit, Turkey). The division was merely pragmatic: the empire was called "indivisible" in off
+  + Wikipedia: Tetrarchy | Even so, the term did not catch on in the literature until Otto Seeck used it in 1897. The first phase, sometimes referred to as the diarchy ("rule of two"), involved the designation of the general Maximian as co-emperor—firstly as caesar (heir apparent) in 28
+  + Wikipedia: Tetrarchy | The Tetrarchy was the system instituted by Roman emperor Diocletian to govern the ancient Roman Empire by dividing it between two emperors, the augusti, and their junior colleagues and designated successors, the caesares. It was kept in place between AD 293 an
+  + Wikipedia: Tetrarchy | Similarly, Constantius defeated the British usurper Allectus, Maximian pacified the Gauls, and Diocletian crushed the revolt of Domitianus in Egypt. When in 305 the 20-year term of Diocletian and Maximian ended, both abdicated. Their caesares, Galerius and Con
+=== q027 Which natural boundaries did Augustus advise his successors not to go beyond?
+REF: The Atlantic Ocean to the west, the Rhine and Danube to the north, the Euphrates to the east, and the deserts of Arabia and Africa to the south.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 1']
+  + Gibbon, Decline and Fall, Vol. 1 | His generals, in the early part of his reign, attempted the reduction of Ethiopia and Arabia Felix. They marched near a thousand miles to the south of the tropic; but the heat of the climate soon repelled the invaders, and protected the un-warlike natives of t
+=== q028 Which period did Gibbon describe as the time when the human race was most happy and prosperous?
+REF: The period from the death of Domitian to the accession of Commodus (AD 96-180).
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 3']
+  + Gibbon, Decline and Fall, Vol. 1 | But his life was the noblest commentary on the precepts of Zeno. He was severe to himself, indulgent to the imperfections of others, just and beneficent to all mankind. He regretted that Avidius Cassius, who excited a rebellion in Syria, had disappointed him, 
+=== q029 What did the Constitutio Antoniniana of 212 do?
+REF: Issued by Caracalla, it granted Roman citizenship to all free men in the empire.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 6', 'Wikipedia: Constitutio Antoniniana']
+  + Wikipedia: Caracalla | The emperor filled all of the roles in the legal system as judge, legislator, and administrator. The Constitutio Antoniniana (lit. "Constitution of Antoninus", also called "Edict of Caracalla" or "Antonine Constitution") was an edict issued in 212 by Caracalla
+  + Wikipedia: Constitutio Antoniniana | The Constitutio Antoniniana (Latin for "Constitution [or Edict] of Antoninus"), also called the Edict of Caracalla or the Antonine Constitution, was an edict issued in AD 212 by the Roman emperor Caracalla. It declared that all free men in the Roman Empire wer
+  + Wikipedia: Constitutio Antoniniana | In the analyses of more recent scholars, the Constitutio Antoniniana marks a major milestone in the provincialisation of Roman law, meaning that the gap between private law in the provinces and private law in Italia narrowed. This is because, in granting citiz
+  + Wikipedia: Imperial Roman army | He doubled the size of the imperial escort cavalry, the equites singulares Augusti, to 2,000 by drawing select detachments from alae on the borders. His comitatus thus numbered some 17,000 men. The rule of Gallienus saw the appointment of a senior officer, wit
+=== q030 What was Greek fire?
+REF: An incendiary weapon used by the Byzantine navy from about 672; its secret was attributed to Callinicus, a refugee from Heliopolis in Syria.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 52', 'Wikipedia: Greek fire']
+  + Wikipedia: Greek fire | Then add to the asphalt the tiniest amount of quicklime. But because the sun is at its zenith, one must pound it carefully and protect the face, for it will ignite suddenly. When it catches fire, one should seal it in some copper receptacle; in this way you wi
+=== q031 Where did Diocletian retire after abdicating in 305?
+REF: To his palace near Salona on the Dalmatian coast, at modern Split in Croatia.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 13', "Wikipedia: Diocletian's Palace"]
+  + Wikipedia: Diocletian's Palace | Diocletian's Palace (Croatian: Dioklecijanova palača, pronounced [diokletsijǎːnova pǎlatʃa]; Latin: Palatium Diocletiani) is an ancient Roman palace and fortress complex in Split, Croatia. It was built at the end of the third century AD by the Roman Emperor Di
+  + Wikipedia: Diocletian | Bureaucratic and military growth, constant campaigning, and construction projects increased the state's expenditures and necessitated a comprehensive tax reform. From at least 297 on, imperial taxation was standardized, made more equitable, and levied at gener
+  + Wikipedia: Diocletian | It is likely that Maxentius received the same treatment. In Lactantius's account, when Diocletian announced that he was to resign, the entire crowd turned to face Constantine. It was not to be: Severus II and Maximinus II were declared caesars. Maximinus appea
+  + Wikipedia: Diocletian's Palace | The elaborate architectural composition of the arcaded gallery on its upper floor differs from the more severe treatment of the three shore facades. A monumental gate in the middle of each wall led to an enclosed courtyard. The southern 'Sea Gate' (the Porta M
+=== q032 To which city did the Western imperial court move in 402?
+REF: Ravenna, chosen by Honorius because its marshes made it easy to defend.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 30', 'Wikipedia: Ravenna']
+  + Wikipedia: Ravenna | Nowadays, the city is landlocked, but Ravenna remained an important seaport on the Adriatic until the early Middle Ages. During the Germanic campaigns, Thusnelda, widow of Arminius, and Marbod, King of the Marcomanni, were confined at Ravenna. Ravenna greatly 
+  + Wikipedia: Sack of Rome (410) | The Goths captured a few unnamed cities and besieged the Western Roman capital Mediolanum. Stilicho, now with Alan and Vandal federates in his army, relieved the siege, forcing a crossing at the Adda river. Alaric retreated to Pollentia. On Easter Sunday, 6 Ap
+  + Wikipedia: Sack of Rome (410) | The sack of Rome on 24 August 410 AD was undertaken by the Visigoths led by their king, Alaric. At that time, Rome was no longer the administrative capital of the Western Roman Empire, having been replaced first by Mediolanum (now Milan) in 286 and then by Rav
+=== q033 What was the Corpus Juris Civilis?
+REF: The collection of Roman law compiled in 529-534 by order of Justinian, under the jurist Tribonian.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 44', 'Wikipedia: Corpus Juris Civilis']
+  + Wikipedia: Justinian I | The total of Justinian's legislation is known today as the Corpus juris civilis. It consists of the Codex Justinianeus, the Digesta or Pandectae, the Institutiones, and the Novellae. Early in his reign, Justinian had appointed the quaestor Tribonian to oversee
+  + Wikipedia: Corpus Juris Civilis | The Corpus Juris (or Iuris) Civilis ("Body of Civil Law") is the modern name for a collection of fundamental works in jurisprudence, enacted from 529 to 534 by order of Roman Emperor Justinian I. It is also sometimes referred to metonymically after one of its 
+  + Wikipedia: Corpus Juris Civilis | Six months after his accession, in order to reduce the great number of imperial constitutions and thus also the number of court proceedings, Justinian arranged for the creation of a new collection of imperial constitutions (Codex Iustinianus). The commission i
+  + Wikipedia: Corpus Juris Civilis | Tribonian's commission surveyed the works of classical jurists who were assumed in Justinian's time to have the authority to clarify law (ius respondendi) and whose works were still available. In total, there are excerpts from 38 jurists in the Digest. The "Co
+=== q034 Why, according to Gibbon, did the Western Roman Empire fall?
+REF: He called the decline the natural and inevitable effect of immoderate greatness, and summed up his narrative as the triumph of barbarism and religion.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 38 (General Observations)', 'Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 71']
+=== q035 Why did Constantine choose Byzantium as the site of his new capital?
+REF: Its position on the Bosphorus between Europe and Asia was easy to defend, commanded trade between the Black Sea and the Mediterranean, and lay close to the Danube and eastern frontiers.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 17', 'Wikipedia: Constantinople']
+  + Gibbon, Decline and Fall, Vol. 2 | Before Constantine gave a just preference to the situation of Byzantium, he had conceived the design of erecting the seat of empire on this celebrated spot, from whence the Romans derived their fabulous origin. The extensive plain which lies below ancient Troy
+  + Gibbon, Decline and Fall, Vol. 2 | With these views, Diocletian had selected and embellished the residence of Nicomedia: but the memory of Diocletian was justly abhorred by the protector of the church: and Constantine was not insensible to the ambition of founding a city which might perpetuate 
+=== q036 Why did the Goths cross the Danube into the empire in 376?
+REF: They were fleeing the Huns and were admitted by Valens; abuse by Roman officials then provoked the revolt that led to Adrianople.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 26', 'Wikipedia: Gothic War (376–382)']
+  + Wikipedia: Fall of the Western Roman Empire | He confirmed the rights and privileges of the pagan priests, and confirmed the right of pagans to be the exclusive caretakers of their temples. Valentinian died of an apoplexy while shouting at envoys of Germanic leaders. His successors in the West were childr
+  + Wikipedia: Attila | His family was from a noble lineage, but it is uncertain whether they constituted a royal dynasty. Attila's birthdate is debated; journalist Éric Deschodt and writer Herman Schreiber have proposed a date of 395. However, historian Iaroslav Lebedynsky and archa
+  + Wikipedia: Battle of Adrianople | The Battle of Adrianople, also known as Battle of Hadrianopolis, was fought between the Eastern Roman army led by the Roman emperor Valens and Gothic rebels (largely Thervings as well as Greutungs, non-Gothic Alans, and various local rebels), led by Fritigern.
+=== q037 Why did Hadrian build his wall in Britain?
+REF: To mark and defend the northern frontier and control movement across it; his biography says it was built to separate the Romans from the barbarians.
+SRC: ["Wikipedia: Hadrian's Wall"]
+  + Wikipedia: Hadrian | Hadrian may have consciously exploited these positive, popular connections during his own travels. In the Historia Augusta, Hadrian is described as "a little too much Greek", too cosmopolitan for a Roman emperor. Prior to Hadrian's arrival in Britannia, the pr
+  + Wikipedia: Hadrian's Wall | In recent years, despite the evidence of the wall's over 270-year manned presence, some scholars have disagreed with the established narrative over how much of a threat the inhabitants of northern Britain presented to the Romans, and whether there was any econ
+  + Wikipedia: Hadrian's Wall | It might be thought of as the Roman equivalent of barbed wire, a measure to delay an enemy attack and hold the attackers within range of the missiles of the defenders. The curtain wall was not mainly a continuously-embattled defensive line, rather it would det
+=== q038 Why is 476 traditionally used as the end of the Western Roman Empire?
+REF: Odoacer deposed Romulus Augustulus, did not take the imperial title himself, and sent the imperial regalia to Constantinople.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 36', 'Wikipedia: Fall of the Western Roman Empire']
+  + Wikipedia: Fall of the Western Roman Empire | Roman forces were unable to exterminate, expel or subjugate them (as was their normal practice). In 395, after winning two destructive civil wars, Theodosius I died. He left a collapsing field army, and the Empire divided between the warring ministers of his t
+  + Wikipedia: Fall of the Western Roman Empire | The Anonymus Valesianus wrote that Odoacer, "taking pity on his youth" (he was then 16 years old), spared Romulus' life and granted him an annual pension of 6,000 solidi before sending him to live with relatives in Campania. Odoacer installed himself as ruler 
+=== q039 How did Diocletian's policy toward Christians differ from Constantine's?
+REF: Diocletian began the Great Persecution in 303; Constantine favored Christianity, and with Licinius granted toleration in 313 (the Edict of Milan).
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 16', 'Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 20', 'Wikipedia: Edict of Milan']
+  + Wikipedia: Constantine the Great | The Legio II Parthica was removed from Albano Laziale, and the remainder of Maxentius' armies were sent to do frontier duty on the Rhine. In the following years, Constantine gradually consolidated his military superiority over his rivals in the crumbling Tetra
+  + Wikipedia: Roman Empire | Imperially authorized persecutions were limited and sporadic, with martyrdoms occurring most often under the authority of local officials. Tacitus reports that after the Great Fire of Rome in AD 64, the emperor attempted to deflect blame from himself onto the 
+=== q040 Compare the sack of Rome in 410 with the sack of 455.
+REF: In 410 Alaric's Visigoths plundered the city for three days; in 455 Genseric's Vandals, arriving by sea, plundered it for about two weeks and carried off captives and treasure.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 31', 'Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 36', 'Wikipedia: Sack of Rome (455)']
+  + Wikipedia: Sack of Rome (455) | Maximus tried to flee Rome, but was spotted by an angry mob and stoned to death before being thrown into the Tiber. Before approaching, the Vandals knocked down the aqueducts that supplied water to the city. Pope Leo I was able to convince Gaiseric to spare th
+  + Wikipedia: Sack of Rome (455) | The two-week Vandal sack of 455 is generally considered more destructive than the three-day Visigoth sack of 410. Victor of Vita records that several shiploads of slave captives arrived in Africa from Rome, who were then divided between the Vandals. Deogratias
+=== q041 How did the fates of the Western and Eastern Roman empires differ after 476?
+REF: The West broke up into Germanic kingdoms, while the Eastern (Byzantine) empire survived until the fall of Constantinople in 1453.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 36', 'Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 68', 'Wikipedia: Byzantine Empire']
+  + Wikipedia: Roman Empire | Theodosius I, the last emperor to rule over both East and West, died in 395 after making Christianity the state religion. The Western Roman Empire began to disintegrate in the early 5th century. The Romans fought off all invaders, most famously Attila, but the
+  + Wikipedia: Roman Empire | The Roman Empire was a state that dominated the Mediterranean and much of Europe, Western Asia, and North Africa during the classical period. The Roman Republic had previously conquered most of these territories, which later came under permanent single-person 
+  + Wikipedia: Roman Empire | With the fall of Ravenna to the Germanic Herulians and the deposition of Romulus Augustus in 476 by Odoacer, the Western Empire finally collapsed. The Byzantine (Eastern Roman) Empire survived for another millennium with Constantinople as its sole capital, unt
+=== q042 How did Augustus's style of rule differ from Diocletian's?
+REF: Augustus kept the forms of the Republic and presented himself as first citizen; Diocletian ruled as an open autocrat with diadem, court ceremony and prostration.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 3', 'Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 13']
+  + Wikipedia: Crisis of the Third Century | However the trend of civil war would continue after the abdication of Diocletian in the Civil wars of the Tetrarchy (306–324) until the rise of Constantine the Great as sole Emperor. The first Roman emperor Augustus, who had established the Pax Augusta ('Peace
+=== q043 Compare the frontier policies of Trajan and Hadrian.
+REF: Trajan expanded the empire by conquering Dacia and pushing into Mesopotamia; Hadrian gave up the eastern conquests and consolidated fixed frontiers.
+SRC: ['Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 1', 'Wikipedia: Hadrian']
+  + Wikipedia: Hadrian | Hadrian ( HAY-dree-ən; born Publius Aelius Hadrianus, 24 January 76 – 10 July 138) was Roman emperor from 117 to 138. His form of address as Roman emperor was Imperator Caesar Traianus Hadrianus Augustus. Hadrian was born in Italica, in the present-day Andalus
+  + Wikipedia: Roman Empire | Geography alongside meticulous written records were central concerns of Roman Imperial administration. The Empire reached its largest expanse under Trajan (r. 98–117), encompassing 5 million km2. The traditional population estimate of 55–60 million inhabitants

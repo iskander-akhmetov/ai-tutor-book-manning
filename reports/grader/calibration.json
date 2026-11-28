@@ -1,0 +1,123 @@
+{
+  "n_answers": 80,
+  "n_items": 20,
+  "student_model": "qwen3:8b",
+  "mean_score": {
+    "gemma3:4b": 2.2375,
+    "gemma3:27b": 2.425,
+    "gpt-oss:20b": 1.6375,
+    "qwen3:30b": 1.5625
+  },
+  "needs_review": {
+    "gemma3:4b": 0,
+    "gemma3:27b": 0,
+    "gpt-oss:20b": 0,
+    "qwen3:30b": 1
+  },
+  "length_bias": {
+    "gemma3:4b": 0.23199743900509234,
+    "gemma3:27b": 0.04589246336256021,
+    "gpt-oss:20b": 0.20169756395387153,
+    "qwen3:30b": -0.08111466605889123
+  },
+  "vs_intended_level": {
+    "gemma3:4b": {
+      "pearson": 0.707419943314729,
+      "spearman": 0.7139294031203167,
+      "qwk": 0.6699029126213591,
+      "mae": 0.8125,
+      "mean_diff": 0.4875
+    },
+    "gemma3:27b": {
+      "pearson": 0.6111100512202033,
+      "spearman": 0.6223529441629773,
+      "qwk": 0.5441595441595442,
+      "mae": 1.0,
+      "mean_diff": 0.675
+    },
+    "gpt-oss:20b": {
+      "pearson": 0.6680206076772888,
+      "spearman": 0.6491890361015515,
+      "qwk": 0.6644649933949802,
+      "mae": 0.8875,
+      "mean_diff": -0.1125
+    },
+    "qwen3:30b": {
+      "pearson": 0.6512353050960199,
+      "spearman": 0.654137087552391,
+      "qwk": 0.6336134453781512,
+      "mae": 0.8875,
+      "mean_diff": -0.1875
+    }
+  },
+  "pairwise": {
+    "gemma3:4b vs gemma3:27b": {
+      "pearson": 0.7670993984972547,
+      "spearman": 0.7809213977521017,
+      "qwk": 0.7571636716852841,
+      "mae": 0.6625,
+      "mean_diff": -0.1875
+    },
+    "gemma3:4b vs gpt-oss:20b": {
+      "pearson": 0.7128665676171065,
+      "spearman": 0.7193123945587058,
+      "qwk": 0.6580981710766136,
+      "mae": 0.95,
+      "mean_diff": 0.6
+    },
+    "gemma3:4b vs qwen3:30b": {
+      "pearson": 0.7106239499461815,
+      "spearman": 0.7301944731459012,
+      "qwk": 0.6218519953506393,
+      "mae": 0.975,
+      "mean_diff": 0.675
+    },
+    "gemma3:27b vs gpt-oss:20b": {
+      "pearson": 0.8228802695964422,
+      "spearman": 0.8314583034914407,
+      "qwk": 0.7063704838503766,
+      "mae": 0.9125,
+      "mean_diff": 0.7875
+    },
+    "gemma3:27b vs qwen3:30b": {
+      "pearson": 0.8037513558689385,
+      "spearman": 0.8085984996441683,
+      "qwk": 0.651764705882353,
+      "mae": 0.8625,
+      "mean_diff": 0.8625
+    },
+    "gpt-oss:20b vs qwen3:30b": {
+      "pearson": 0.7535651108278484,
+      "spearman": 0.7461841967109037,
+      "qwk": 0.7272375048430841,
+      "mae": 0.65,
+      "mean_diff": 0.075
+    }
+  },
+  "mean_by_level": {
+    "gemma3:4b": {
+      "correct": 3.7,
+      "partial": 2.5,
+      "vague": 1.9,
+      "wrong": 0.85
+    },
+    "gemma3:27b": {
+      "correct": 3.6,
+      "partial": 2.9,
+      "vague": 1.55,
+      "wrong": 1.65
+    },
+    "gpt-oss:20b": {
+      "correct": 3.25,
+      "partial": 1.85,
+      "vague": 1.05,
+      "wrong": 0.4
+    },
+    "qwen3:30b": {
+      "correct": 2.75,
+      "partial": 1.95,
+      "vague": 0.75,
+      "wrong": 0.8
+    }
+  }
+}

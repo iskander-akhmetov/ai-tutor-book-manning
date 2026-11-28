@@ -1,0 +1,10 @@
+{
+  "questions": 43,
+  "pairs": 1474,
+  "kappa": 0.408,
+  "agree": 1101,
+  "both_relevant": 215,
+  "only_gpt-oss:20b": 2,
+  "only_gemma3:27b": 371,
+  "seconds": 1808
+}

@@ -1,0 +1,21 @@
+{
+  "qwen3:30b-8k": {
+    "judge": "gpt-oss:20b",
+    "answered_in_scope": "41/43",
+    "false_abstention_rate": 0.046511627906976744,
+    "oos_abstained": "7/7",
+    "citation_precision": 0.7971544715447154,
+    "faithful": 0.9878048780487805,
+    "correct": 0.926829268292683,
+    "relevant": 0.9878048780487805,
+    "latency_p50_s": 4.824258149979869,
+    "latency_p95_s": 11.730983500019647,
+    "prompt_tokens_mean": 970.68,
+    "completion_tokens_mean": 865.9,
+    "errors": 0,
+    "judge_errors": 0,
+    "abstain_reasons": {
+      "low_support": 2
+    }
+  }
+}
