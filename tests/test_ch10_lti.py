@@ -8,7 +8,7 @@ pytest.importorskip("fastapi")
 jwt = pytest.importorskip("jwt")
 rsa = pytest.importorskip("cryptography.hazmat.primitives.asymmetric.rsa")
 from fastapi import FastAPI  # noqa: E402
-from fastapi.testclient import TestClient  # noqa: E402
+from fastapi.testclient import TestClient as FastAPITestClient  # noqa: E402
 
 from aitutor.serve.lti import (  # noqa: E402
     AGS_ENDPOINT,
@@ -120,7 +120,7 @@ def _client(public):
     app = FastAPI()
     app.include_router(create_lti_router({ISS: PLATFORM}, redirect_uri="https://tutor.example/lti/launch",
                                          secret=SECRET, key_resolver=lambda p, t: public))
-    return TestClient(app, base_url="https://testserver")
+    return FastAPITestClient(app, base_url="https://testserver")
 
 
 def test_login_redirects_with_oidc_parameters(keys):

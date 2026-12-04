@@ -19,7 +19,7 @@ jobs:
           cache: pip
           cache-dependency-path: pyproject.toml
       - name: Install
-        run: pip install -e ".[dev,eval,serve]"
+        run: pip install -e ".[dev,eval,serve,lti]"
       - name: Offline tests
         run: pytest -m "not models" -q
 

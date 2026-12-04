@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "aitutor"
 version = "0.1.0"
-description = "Companion code for the book Building AI Tutors with LLMs and RAG"
+description = "Companion code for the book Build an AI Tutor (Manning 11-chapter edition)"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Iskander Akhmetov", email = "iskander.akhmetov@gmail.com" }]

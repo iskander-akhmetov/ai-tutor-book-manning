@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 import pytest
 
 pytest.importorskip("fastapi")
-from fastapi.testclient import TestClient  # noqa: E402
+from fastapi.testclient import TestClient as FastAPITestClient  # noqa: E402
 
 from aitutor.config import Settings  # noqa: E402
 from aitutor.serve.app import create_app  # noqa: E402
@@ -71,7 +71,7 @@ def stub():
 
 @pytest.fixture
 def client(stub):
-    return TestClient(create_app(stub, rate_limit_per_min=1000, settings=Settings()))
+    return FastAPITestClient(create_app(stub, rate_limit_per_min=1000, settings=Settings()))
 
 
 def test_health(client):
@@ -102,7 +102,7 @@ def test_abstention_offers_fallbacks(client):
 
 def test_teacher_can_disable_fallback(stub, monkeypatch):
     monkeypatch.setenv("AITUTOR_ALLOW_WEB_FALLBACK", "0")
-    c = TestClient(create_app(stub, settings=Settings()))
+    c = FastAPITestClient(create_app(stub, settings=Settings()))
     assert c.post("/api/ask", json={"question": "Best pizza?"}).json()["offer_fallbacks"] == ["model"]
     assert c.post("/api/ask", json={"question": "x", "source": "web"}).status_code == 403
 
@@ -113,7 +113,7 @@ def test_validation_rejects_bad_body(client):
 
 
 def test_auth_required_when_tokens_set(stub):
-    c = TestClient(create_app(stub, api_tokens={"s3cret"}))
+    c = FastAPITestClient(create_app(stub, api_tokens={"s3cret"}))
     q = {"question": "When was Hadrian's Wall begun?"}
     assert c.get("/health").status_code == 200
     assert c.post("/api/ask", json=q).status_code == 401
@@ -122,7 +122,7 @@ def test_auth_required_when_tokens_set(stub):
 
 
 def test_rate_limit_returns_429(stub):
-    c = TestClient(create_app(stub, rate_limit_per_min=2))
+    c = FastAPITestClient(create_app(stub, rate_limit_per_min=2))
     q = {"question": "When did Augustus die?"}
     codes = [c.post("/api/ask", json=q).status_code for _ in range(3)]
     assert codes == [200, 200, 429]
@@ -164,7 +164,7 @@ def test_streaming_uses_ask_stream_when_available(stub):
         yield "deposed him."
         yield Answer(text="Odoacer deposed him.", source="corpus")
     stub.ask_stream = ask_stream
-    c = TestClient(create_app(stub))
+    c = FastAPITestClient(create_app(stub))
     events = _events(c.post("/api/ask/stream", json={"question": "Who?"}).text)
     assert [d["text"] for e, d in events if e == "token"] == ["Odoacer ", "deposed him."]
 
@@ -212,7 +212,7 @@ def test_event_logger_receives_redacted_question(stub):
             self.rows.append(kw)
 
     rec = Recorder()
-    c = TestClient(create_app(stub, event_logger=rec))
+    c = FastAPITestClient(create_app(stub, event_logger=rec))
     c.post("/api/ask", json={"question": "My IIN is 080215650123, who was Augustus?"})
     assert "[IIN]" in rec.rows[0]["question"] and "080215650123" not in rec.rows[0]["question"]
 
